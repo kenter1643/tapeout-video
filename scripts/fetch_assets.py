@@ -17,10 +17,15 @@ def get(url, dest):
 
 def main(engine="kokoro"):
     fd = os.path.join(ROOT, "fonts"); os.makedirs(fd, exist_ok=True)
+    system_font = any(os.path.exists(os.path.join(d, "NotoSansCJK-Bold.ttc"))
+                      for d in ("/usr/share/fonts/opentype/noto", "/usr/share/fonts/noto-cjk"))
     for w, u in FONTS.items():
         p = os.path.join(fd, f"NotoSansCJKsc-{w}.otf")
-        if not os.path.exists(p):
-            get(u, p)
+        if not os.path.exists(p) and not system_font:
+            try:
+                get(u, p)
+            except Exception as e:  # 下载失败不中断，渲染时找不到字体会再提示
+                print(f"字体下载失败（{e}），可设置 GH_PROXY 后重试")
     if engine in ("kokoro", "clone"):
         import voice
         if PROXY:
