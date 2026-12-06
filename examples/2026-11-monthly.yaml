@@ -1,0 +1,170 @@
+# TapeOut 十一月月报（已出片的示例剧本，新剧本照这个格式写）
+meta:
+  series: TAPEOUT 月报
+  period: "2026.11"
+  host: 昆哥
+  tagline: 十一月建设者成绩单
+  # avatar: host.png        # 主持人头像，相对剧本所在目录；不写就用技能自带的 assets/host.png 或占位圆章
+
+voice:
+  engine: kokoro            # kokoro = AI 男声；clone = 用主持人录音克隆；none = 无配音
+  sid: 52
+  speed: 1.08
+  # ref_audio: voice_sample.m4a
+  # ref_text: 早上好，TapeOut 的兄弟姐妹们，我是昆哥。今天给大家带来最新的建设者动态，我们一起来看看。
+
+music: true
+
+# 只影响配音读法、不影响字幕（内置表已包含常用 TapeOut 词汇）
+pronounce:
+  Siman Labs: 西曼 Labs
+  Tiny Tapeout: Tiny Tape Out
+  Keccak 256: 凯查克 two five six
+
+# 片尾名单 = 所有卡片里的 @账号（按出场顺序）+ 这里补充的账号（空格分隔）
+roll_extra: >-
+  @tapeuptony @Ignixbot @CoTape_1 @M7T2002 @TapeSurge @benson_doge @Richard_buildai @thewhoChen
+  @TapePetDao @UnaBehindMars @hardline_01 @Mizaza1997_ @wocean434191 @zsylxq @Theairresearch @AwuIndahouse
+  @AurumworId @TapeExit @PinCheck_ @encrypt_wizard @ShieldSuite_ @LaikaAIOfficial @0x4ae4 @ggglgggl123
+  @ywweb3 @zhutourouETH @misaENFP @web3lgx @Ciciyingying @kabuild131419 @blmario669 @CryptoJimiX
+  @9118Liwei @GKCDAO @FirstoAI @0x_dadada @Simon7394466717 @YsmmWeb3 @Tapekoala @93bitmap
+
+scenes:
+  - kind: intro
+    chapter: 开场
+    headline: [十一月, 建设者成绩单]
+    sub: 29 期早报 · 70+ 位 Builder · 一个都不落
+    lines:
+      - 早上好，TapeOut 的兄弟姐妹们，我是昆哥！
+      - 十一月，我每天早上给大家报一遍进展，一共报了 29 期。
+      - 今天把这一个月攒起来，按人头，给每一位 Builder 记一笔账。
+
+  - kind: numbers
+    chapter: 一句话总结
+    title: 挖出来，花出去
+    numbers:
+      - {value: "29", label: 期早报}
+      - {value: "20,749", label: 台矿机}
+      - {value: "290.1", label: BEM / 日 官方矿池}
+      - {value: "70+", label: 位建设者}
+    lines:
+      - 十一月用一句话说：BEM 从「挖出来」变成了「花出去」，
+      - DeWEB 从「能发网站」长成了「能聊天、能传文件、能开店」。
+      - 全网矿机两万多台，官方矿池两期合计每天产出 290 枚 BEM。
+      - 被早报点名的建设者，超过 70 位。
+
+  - kind: cards
+    chapter: 主线一
+    title: 协议与 BEM 经济
+    lines:
+      - 先说协议。
+      - say: 11 月 9 号，B 神完成升级：新处理器的协议费统一只收 BEM，一半直接销毁。
+        cards: ["@Blonskr | 协议费统一收 BEM，50% 销毁"]
+      - say: "@BEMGoGoGo 把规则讲透了：按笔收，不按个收。"
+        tts: BEM Go Go Go 把规则讲透了：按笔收，不按个收。
+        cards: ["@BEMGoGoGo | 讲透费用规则与经济闭环"]
+      - say: 官方 Behemoth 矿池二期，一个 NAND 一个 NAND 地凑，11 月 24 号开机，7 台新矿机上线。
+        cards: ["@tapemineworld | 矿池二期：1,033 个 NAND，7 台新矿机"]
+      - say: TapeOut Market 也说到做到，拿手续费回购 BEM，打进了黑洞。
+        cards: ["@tapeoutmarket_x | 手续费回购 BEM 并燃烧"]
+      - 挖矿的人产出 BEM，建设的人消耗 BEM，协议两头接上了。
+
+  - kind: cards
+    chapter: 主线二
+    title: DeWEB 长大了
+    lines:
+      - 这个月最大的变化在 DeWEB。
+      - say: 11 月 19 号，官方推出 TapeRelay，文件和消息走链下加密传输，不用每条都付 Gas。
+        cards: ["@TapeOutWorld | 推出 TapeRelay，补全存储与通讯"]
+      - say: 一周后，B 神拿它做出了 TapeTape：没有服务器的加密聊天，一次更新 70 多项改动，目标一百万用户。
+        cards: ["@Blonskr | 发布 TapeTape，2.1.0 版 70+ 项改动"]
+      - say: Fab X 让每个 DeWEB 都接入 TapeRelay，每个电路免费 5G。
+        tts: Fab X 让每个 DeWEB 都接入 TapeRelay，每个电路免费 5 G。
+        cards: ["@Fabx_global | 全部 DeWEB 接入 TapeRelay，免费 5 GiB"]
+      - say: TapeCircle 上了 Chat 和任务广场。
+        cards: ["@RaccooonForge | TapeCircle：Chat、任务广场、.tape 链接"]
+      - say: 羊总月底又放了个大招：YouTape，还顺手开源了。
+        cards: ["@xiaozhanyangx | 发布 YouTape，开源 OpenYouTape"]
+      - say: DeWEB Desktop 一个月迭代了四版，安卓端也开源了。
+        cards: ["@Yuh5542 | DeWEB Desktop 四版迭代，安卓端开源"]
+
+  - kind: cards
+    chapter: 主线三
+    title: AI Agent
+    lines:
+      - AI 这条线也很热闹。
+      - say: TapeAI 的 Agent 工厂上线，TAI 预存攒了将近三万枚 BEM，6219 个检察官参与快照。
+        cards: ["@TapeAIAgent | Agent 工厂上线，TAI 预存 29,232 BEM"]
+      - say: Bruce 发布了 TapeAPI 3.0。
+        cards: ["@BruceBlue | 发布 TapeAPI 3.0"]
+      - say: OwlGate 一句话就能让 Agent 去挂单买矿机。
+        cards: ["@kvzuobai | OwlGate：自然语言让 Agent 交易矿机"]
+      - say: Fusebox 上了主网：Agent 负责付款，电路负责拍板。
+        cards: ["@sentinel_dapper | Fusebox 上线 X Layer 主网"]
+      - say: 还有 Felix，用 66 秒视频把规则电路讲明白了。
+        cards: ["@FelixWu88888 | 66 秒视频讲清规则电路"]
+
+  - kind: cards
+    chapter: 主线四
+    title: 应用与游戏
+    lines:
+      - say: 产品这边，TapeUP 把整个前端搬上了 DeWEB，前后端全上链。
+        cards: ["@tapeupio | 前端部署 DeWEB，前后端全上链"]
+      - say: TapeLaunch 让一句话就能生成网站再发币。
+        cards: ["@TapeLaunch | 一句话生成 DeWEB 并一键发币"]
+      - say: TapeLiquid 上了现货和永续，Tape Pool 做出了矿机借贷。
+        cards: ["@TAPELIQUID | 上线现货与永续合约", "@Tape_Pool | 矿机借贷上线 X Layer 主网"]
+      - say: 游戏也多了起来：余烬世界更新到第六章，还上了 OKX 推荐榜；
+        cards: ["@EmberWorldX | 余烬世界：第六章、OKX 推荐榜"]
+      - say: TapeFly 让大家手搓果蝇大脑，月底登上了哔哩哔哩；
+        cards: ["@fruitfly_world | TapeFly 果蝇大脑，登陆哔哩哔哩"]
+      - say: 《硅基裂变》开了首测，有人手搓五子棋，还有人上线了遛猫大道。
+        cards: ["@Jackie1101081 | 《硅基裂变》首次外部测试", "@Super7268 | TapeCode 手搓五子棋", "@chipet_ | 上线遛猫大道"]
+
+  - kind: cards
+    chapter: 硬核时刻
+    title: 把电路做到极致
+    lines:
+      - 再给硬核玩家点个名。
+      - say: Bruce 把 TapeOut 电路搬上了 M5Stack 小设备，又把 Keccak 256 编成了四万多个门的网表。
+        cards: ["@BruceBlue | Keccak-256 编成 42,546 门 NAND 网表"]
+      - say: 有人的电路通过了 Tiny Tapeout 的 15 项预检，离真芯片又近一步。
+        cards: ["@syke0x | GC-012 通过 Tiny Tapeout 15 项预检"]
+      - say: 还有人一口气流片了 787 个 NAND 的规则电路。
+        cards: ["@Cedar_0x | 规则电路流片：787 NAND + 16 LATCH"]
+
+  - kind: cards
+    chapter: 舞台与资金
+    title: 钱和舞台都到位了
+    lines:
+      - 舞台和钱也到位了。
+      - say: 基金会发了 1500 BEM 资助，又拿出 100 BEM 奖励 TapeRelay 开源示例，12 月 14 号截止。
+        cards: ["@TapeOutCF | 1,500 BEM 资助 + 100 BEM 开源激励"]
+      - say: Siman Labs 联合办 Builder Camp，TapeUP 拿出一万 USDT。
+        cards: ["@SIMANLABS | 联合发起 Builder Camp，Builder Night"]
+      - X Layer 直播办了两期，Demo Day 首场开张，排行榜上 32 个项目。
+      - say: 火星大哥投了种子轮，还带着《一城一桌》走向全球。
+        cards: ["@bitcoin2themars | 种子轮支持 TapeLiquid，《一城一桌》巡演"]
+
+  - kind: cards
+    chapter: 幕后
+    title: 让生态被看见的人
+    lines:
+      - 还有一群人，可能不写合约，但生态离不开他们。
+      - say: JQ 画漫画、写解读，一个月十几篇；
+        cards: ["@web3xJQ | 漫画日常与十余篇解读"]
+      - say: 还有人天天帮大家扒数据；
+        cards: ["@btc1668899 | 整理清单、规则与测试进度", "@musinoot | 生态地图与链上数据"]
+      - say: 有人用土耳其语讲 TapeOut，有人定投 BEM，已经 77 天。
+        cards: ["@TapeOutTurkiye | 土耳其语科普", "@LT_DCA | 定投 BEM 第 77 天"]
+
+  - kind: outro
+    chapter: 致谢
+    thanks: 感谢每一位 Builder
+    slogan: Build First!
+    roll: auto
+    min_duration: 16
+    lines:
+      - 一个月，从一颗 NAND 门，到聊天、影视、游戏、AI 和金融。
+      - 名单太长，念不完，都在屏幕上了。谢谢每一位 Builder。
+      - 十二月，继续写代码、做产品、交朋友！Build First！

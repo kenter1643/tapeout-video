@@ -1,0 +1,20 @@
+# 每次生成都会用的默认设置（剧本里写了同名设置时，以剧本为准）
+meta:
+  host: 昆哥
+  avatar: assets/host.png        # 把火焰版昆哥头像存成这个文件名（png 或 jpg 都行，jpg 就改成 host.jpg）
+
+voice:
+  engine: kokoro                 # kokoro = AI 男声；clone = 用你自己的录音克隆音色；none = 不配音
+  sid: 52
+  speed: 1.08
+  # 想用自己的声音：把 10~15 秒录音放到 assets/voice_sample.m4a，把下面两行取消注释，
+  # 并把 engine 改成 clone。ref_text 必须和录音里说的话一字不差。
+  # ref_audio: assets/voice_sample.m4a
+  # ref_text: 早上好，TapeOut 的兄弟姐妹们，我是昆哥。今天给大家带来最新的建设者动态，我们一起来看看。
+  num_steps: 4
+
+music: true
+
+# 配音读法（只影响声音，不影响字幕），比如某个账号念错了就加一行
+pronounce:
+  "@Icp_chinese": I C P 中文

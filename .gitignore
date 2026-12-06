@@ -1,0 +1,14 @@
+.venv/
+models/
+fonts/
+work/
+output/*
+!output/.gitkeep
+_to_delete/
+__pycache__/
+*.pyc
+.DS_Store
+daily/*.txt
+daily/*.yaml
+assets/host.*
+assets/voice_sample.*
