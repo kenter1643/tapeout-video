@@ -77,8 +77,8 @@ scripts/             程序代码
 
 本项目代码采用 [MIT 许可证](LICENSE)，可免费商用、修改和再分发，保留版权声明即可。
 
-运行时自动下载的第三方资源有各自的许可证，同样允许商用：
+运行时自动下载的第三方资源不在本仓库里，各有自己的许可证：
 
 - 配音模型 Kokoro-82M（[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 打包）：Apache-2.0
-- 克隆声音模型 ZipVoice：Apache-2.0
+- 克隆声音模型 ZipVoice：代码为 Apache-2.0，但模型用 Emilia 数据集训练，该数据集为 CC BY-NC 4.0（非商用）。商用前请自行确认，默认的 Kokoro 配音不受影响
 - 字体 思源黑体 / Noto Sans CJK：SIL Open Font License 1.1
