@@ -124,6 +124,9 @@ def main():
         if v_ and not os.path.isabs(v_):
             cfg[sec][key] = os.path.join(root, v_)
     script = a.script
+    if not os.path.exists(script):
+        sys.exit(f"找不到文件：{script}\n"
+                 f"先把早报原文存成这个文件再运行，或者先用示例试一下：./run.sh examples/2026-12-01.txt")
     if script.lower().endswith((".txt", ".md")):
         import zaobao, datetime, re as _re
         m = _re.search(r"(\d{4})-(\d{2})-(\d{2})", os.path.basename(script))
